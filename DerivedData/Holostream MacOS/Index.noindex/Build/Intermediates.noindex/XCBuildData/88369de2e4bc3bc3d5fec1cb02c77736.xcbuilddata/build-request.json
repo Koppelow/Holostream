@@ -1,0 +1,54 @@
+{
+  "buildCommand" : {
+    "command" : "prepareForIndexing",
+    "enableIndexBuildArena" : true,
+    "targets" : null
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "092ed08ff22d186c914424923dc50a71de282be79ee39fa339e3633bdc63f4d5"
+    },
+    {
+      "guid" : "092ed08ff22d186c914424923dc50a7149a283477bba85618d1884bf23baef16"
+    },
+    {
+      "guid" : "092ed08ff22d186c914424923dc50a718ab6f65b967b85578f3bcd443b78d32a"
+    }
+  ],
+  "containerPath" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/Holostream MacOS.xcodeproj",
+  "continueBuildingAfterErrors" : true,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "indexbuild",
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData/Holostream MacOS/Index.noindex/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData/Holostream MacOS/Index.noindex/Build/Products",
+      "derivedDataPath" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData/Holostream MacOS/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData/Holostream MacOS/Index.noindex/PrecompiledHeaders",
+      "indexRegularBuildIntermediatesPath" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData/Holostream MacOS/Build/Intermediates.noindex",
+      "indexRegularBuildProductsPath" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData/Holostream MacOS/Build/Products",
+      "pchPath" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData/Holostream MacOS/Index.noindex/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "NO",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "qos" : "utility",
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

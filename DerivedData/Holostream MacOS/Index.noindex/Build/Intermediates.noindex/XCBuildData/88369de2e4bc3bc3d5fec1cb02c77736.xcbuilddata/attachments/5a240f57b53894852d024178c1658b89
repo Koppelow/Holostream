@@ -1,0 +1,12 @@
+{
+  "" : {
+    "dependencies" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData/Holostream MacOS/Index.noindex/Build/Intermediates.noindex/Holostream MacOS.build/Debug-watchos/Holostream MacOSTests.build/Objects-normal/arm64/Holostream MacOSTests-master.d",
+    "diagnostics" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData/Holostream MacOS/Index.noindex/Build/Intermediates.noindex/Holostream MacOS.build/Debug-watchos/Holostream MacOSTests.build/Objects-normal/arm64/Holostream MacOSTests-master.dia",
+    "emit-module-dependencies" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData/Holostream MacOS/Index.noindex/Build/Intermediates.noindex/Holostream MacOS.build/Debug-watchos/Holostream MacOSTests.build/Objects-normal/arm64/Holostream MacOSTests-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData/Holostream MacOS/Index.noindex/Build/Intermediates.noindex/Holostream MacOS.build/Debug-watchos/Holostream MacOSTests.build/Objects-normal/arm64/Holostream MacOSTests-master-emit-module.dia",
+    "swift-dependencies" : "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData/Holostream MacOS/Index.noindex/Build/Intermediates.noindex/Holostream MacOS.build/Debug-watchos/Holostream MacOSTests.build/Objects-normal/arm64/Holostream MacOSTests-master.swiftdeps"
+  },
+  "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/Holograms StreamingTests/Holograms_StreamingTests.swift" : {
+
+  }
+}

@@ -1,0 +1,29 @@
+Target dependency graph (24 targets)
+Target 'Holostream MacOSUITests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSUITests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSUITests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSUITests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSUITests' in project 'Holostream MacOS'
+➜ Explicit dependency on target 'Holostream MacOS' in project 'Holostream MacOS'
+Target 'Holostream MacOSUITests' in project 'Holostream MacOS'
+➜ Explicit dependency on target 'Holostream MacOS' in project 'Holostream MacOS'
+Target 'Holostream MacOSUITests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSUITests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSUITests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSUITests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSUITests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSTests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSTests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSTests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSTests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSTests' in project 'Holostream MacOS'
+➜ Explicit dependency on target 'Holostream MacOS' in project 'Holostream MacOS'
+Target 'Holostream MacOSTests' in project 'Holostream MacOS'
+➜ Explicit dependency on target 'Holostream MacOS' in project 'Holostream MacOS'
+Target 'Holostream MacOSTests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSTests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSTests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSTests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOSTests' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOS' in project 'Holostream MacOS' (no dependencies)
+Target 'Holostream MacOS' in project 'Holostream MacOS' (no dependencies)

@@ -12,6 +12,8 @@ struct Holograms_StreamingApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(VideoStreamViewModel()) // id defaults to 0 unless 1
         }
     }
 }
+

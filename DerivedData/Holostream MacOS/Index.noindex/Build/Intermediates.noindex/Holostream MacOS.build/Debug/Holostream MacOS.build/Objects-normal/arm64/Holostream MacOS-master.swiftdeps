@@ -1,0 +1,20 @@
+version: "Apple Swift version 6.1.2 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)"
+options: "956d71a4c540d1742abad4c747c7aa8d152169f8f2a366a0c3faf3f02dd00fb8"
+build_start_time: [1756311205, 811530000]
+build_end_time: [1756311206, 190618000]
+inputs:
+  ? "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/DerivedData/Holostream MacOS/Index.noindex/Build/Intermediates.noindex/Holostream MacOS.build/Debug/Holostream MacOS.build/DerivedSources/GeneratedAssetSymbols.swift"
+  : [1756311194, 821012726]
+  "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/Holograms Streaming/ContentView.swift": [1756307100, 520417395]
+  ? "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/Holograms Streaming/Holograms_StreamingApp.swift"
+  : [1756227349, 221360807]
+  ? "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/Holograms Streaming/MediaPipe Image Processing/MediaPipe_Image_Processing.swift"
+  : [1752784267, 754398584]
+  "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/Holograms Streaming/SessionStreamer.swift": [1756306312, 32395374]
+  "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/Holograms Streaming/VideoStreamViewModel.swift": [1756306381, 413853213]
+  ? "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/Holograms Streaming/Vision Image Processing/MetalRenderer.swift"
+  : [1756309489, 943801985]
+  ? "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/Holograms Streaming/Vision Image Processing/Vision_Image_Processing.swift"
+  : [1756310122, 196754025]
+  "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/Holograms Streaming/Websocket_Signaling.swift": [1756306456, 55652608]
+  "/Users/fredrikeliassen/Desktop/Holograms Streaming MacOS copy/Holograms Streaming/MetalRendererError.swift": [1755773053, 826218128]
